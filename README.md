@@ -21,7 +21,7 @@ import 'package:bugwatch_sdk/bugwatch_sdk.dart';
 
 void main() {
   Bugwatch.init(
-    'https://bw-YOUR_KEY@bugwatch-api.loadmindx.com/api/22',
+    'https://bw-YOUR_KEY@bugwatch-api.querymindx.tech/api/22',
     environment: 'production',
     release: '1.0.0',
   );
@@ -33,7 +33,7 @@ void main() {
 ## Pure Dart
 
 ```dart
-Bugwatch.init('https://bw-YOUR_KEY@bugwatch-api.loadmindx.com/api/22');
+Bugwatch.init('https://bw-YOUR_KEY@bugwatch-api.querymindx.tech/api/22');
 
 try {
   riskyOperation();

@@ -78,7 +78,7 @@ class Bugwatch {
 ///
 /// ```dart
 /// void main() {
-///   Bugwatch.init('https://bw-KEY@bugwatch-api.loadmindx.com/api/22');
+///   Bugwatch.init('https://bw-KEY@bugwatch-api.querymindx.tech/api/22');
 ///   runZonedGuarded(() => runApp(MyApp()), Bugwatch.captureException);
 /// }
 /// ```

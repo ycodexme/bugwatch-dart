@@ -4,11 +4,11 @@ import 'package:bugwatch_sdk/bugwatch_sdk.dart';
 void main() {
   group('DSN', () {
     test('parses valid DSN', () {
-      final d = BugwatchDsn.parse('https://bw-abc123@bugwatch-api.loadmindx.com/api/22');
+      final d = BugwatchDsn.parse('https://bw-abc123@bugwatch-api.querymindx.tech/api/22');
       expect(d.publicKey, 'bw-abc123');
-      expect(d.baseUrl, 'https://bugwatch-api.loadmindx.com');
+      expect(d.baseUrl, 'https://bugwatch-api.querymindx.tech');
       expect(d.projectId, '22');
-      expect(d.storeUrl, 'https://bugwatch-api.loadmindx.com/api/22/store/');
+      expect(d.storeUrl, 'https://bugwatch-api.querymindx.tech/api/22/store/');
     });
     test('rejects http by default', () {
       expect(() => BugwatchDsn.parse('http://k@h/api/1'), throwsArgumentError);

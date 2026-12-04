@@ -2,7 +2,7 @@ import 'package:bugwatch_sdk/bugwatch_sdk.dart';
 
 Future<void> main() async {
   Bugwatch.init(
-    'https://fc52164cd6faf5f7244edf4b7f6ac910@bugwatch-api.loadmindx.com/api/1',
+    'https://fc52164cd6faf5f7244edf4b7f6ac910@bugwatch-api.querymindx.tech/api/1',
     environment: 'production',
     release: '1.0.0',
   );
