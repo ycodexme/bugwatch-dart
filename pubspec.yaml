@@ -1,6 +1,6 @@
 name: bugwatch_sdk
 description: Official Dart/Flutter SDK for Bugwatch error tracking. Zero dependencies.
-version: 0.1.0
+version: 0.1.1
 repository: https://bugwatch.roomylabs.com
 environment:
   sdk: ">=3.0.0 <4.0.0"

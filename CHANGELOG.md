@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Documentation: use the canonical ingest host `bugwatch-api.querymindx.tech`.
+  The previous `bugwatch-api.loadmindx.com` has no DNS record.
+
 ## 0.1.0
 
 - Initial release of the official Bugwatch SDK for Dart & Flutter.
